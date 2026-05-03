@@ -1,0 +1,10 @@
+pyrogram
+tgcrypto
+yt-dlp
+ffmpeg-python
+motor
+dnspython
+pymongo
+python-dotenv
+requests
+aiohttp
